@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">InstaFocus</string>
+    
+    <!-- Главный экран -->
+    <string name="main_title">Настройки блокировки</string>
+    <string name="limit_title">Дневной лимит</string>
+    <string name="limit_description">Установите максимальное время использования Instagram</string>
+    <string name="hours_format">%d ч.</string>
+    <string name="minutes_format">%d мин.</string>
+    <string name="limit_format">%d ч. %d мин.</string>
+    
+    <!-- Дни недели -->
+    <string name="days_title">Дни недели</string>
+    <string name="days_description">Выберите дни для применения ограничений</string>
+    <string name="day_monday">Пн</string>
+    <string name="day_tuesday">Вт</string>
+    <string name="day_wednesday">Ср</string>
+    <string name="day_thursday">Чт</string>
+    <string name="day_friday">Пт</string>
+    <string name="day_saturday">Сб</string>
+    <string name="day_sunday">Вс</string>
+    
+    <!-- Переключатели -->
+    <string name="enable_protection">Включить защиту</string>
+    <string name="enable_protection_description">Блокировать Instagram при превышении лимита</string>
+    <string name="stealth_mode">Скрытый режим</string>
+    <string name="stealth_mode_description">Скрыть иконку приложения из меню</string>
+    
+    <!-- Секретный код -->
+    <string name="secret_code_title">Секретный код</string>
+    <string name="secret_code_description">Код для быстрого доступа к настройкам</string>
+    <string name="secret_code_hint">Введите код (например: *5555#)</string>
+    <string name="secret_code_applied">Код установлен</string>
+    
+    <!-- Статистика -->
+    <string name="statistics_title">Статистика</string>
+    <string name="used_today">Использовано сегодня</string>
+    <string name="remaining">Осталось</string>
+    <string name="reset_stats">Сбросить статистику</string>
+    
+    <!-- Кнопки -->
+    <string name="save_settings">Сохранить</string>
+    <string name="cancel">Отмена</string>
+    <string name="grant_permissions">Предоставить разрешения</string>
+    <string name="open_settings">Открыть настройки</string>
+    
+    <!-- Экран блокировки -->
+    <string name="block_title">Лимит исчерпан!</string>
+    <string name="block_message">Вы достигли дневного лимита использования Instagram</string>
+    <string name="block_unlock_time">Разблокировка завтра в 00:00</string>
+    <string name="block_motivation">Время заняться чем-то полезным!</string>
+    <string name="block_time_remaining">Осталось: %s</string>
+    
+    <!-- Разрешения -->
+    <string name="permission_usage_title">Доступ к использованию</string>
+    <string name="permission_usage_message">Приложению требуется доступ к статистике использования для отслеживания времени в Instagram</string>
+    <string name="permission_accessibility_title">Специальные возможности</string>
+    <string name="permission_accessibility_message">Приложению требуется доступ к специальным возможностям для блокировки Instagram</string>
+    <string name="permission_overlay_title">Разрешение на показ поверх других окон</string>
+    <string name="permission_overlay_message">Приложению требуется разрешение на показ поверх других окон для блокировки экрана</string>
+    <string name="permission_calls_title">Доступ к звонкам</string>
+    <string name="permission_calls_message">Приложению требуется доступ к звонкам для перехвата секретного кода</string>
+    
+    <!-- Инструкции -->
+    <string name="instruction_step_1">Шаг 1 из 4</string>
+    <string name="instruction_usage">Предоставьте доступ к использованию приложений для мониторинга времени</string>
+    <string name="instruction_accessibility">Включите службу специальных возможностей для блокировки Instagram</string>
+    <string name="instruction_overlay">Разрешите показ поверх других окон</string>
+    <string name="instruction_complete">Настройка завершена!</string>
+    
+    <!-- Уведомления -->
+    <string name="notification_channel_name">Мониторинг Instagram</string>
+    <string name="notification_channel_description">Уведомления о работе приложения</string>
+    <string name="notification_title">InstaFocus активен</string>
+    <string name="notification_text">Отслеживание использования Instagram</string>
+    
+    <!-- Ошибки -->
+    <string name="error_instagram_not_found">Instagram не установлен на устройстве</string>
+    <string name="error_permission_denied">Разрешение не предоставлено</string>
+    <string name="error_generic">Произошла ошибка</string>
+    
+    <!-- Настройки по умолчанию -->
+    <string name="default_limit_hours">0</string>
+    <string name="default_limit_minutes">30</string>
+    <string name="default_secret_code">*5555#</string>
+</resources>

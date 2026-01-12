@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/block_background"
+    android:keepScreenOn="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="32dp">
+
+        <!-- Иконка замка -->
+        <ImageView
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:layout_marginBottom="32dp"
+            android:src="@drawable/ic_lock"
+            android:contentDescription="Заблокировано" />
+
+        <!-- Заголовок -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:text="@string/block_title"
+            android:textColor="@color/block_accent"
+            android:textSize="32sp"
+            android:textStyle="bold" />
+
+        <!-- Сообщение -->
+        <TextView
+            android:id="@+id/tvBlockMessage"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp"
+            android:gravity="center"
+            android:text="@string/block_message"
+            android:textColor="@color/block_text"
+            android:textSize="18sp" />
+
+        <!-- Мотивационное сообщение -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="48dp"
+            android:text="@string/block_motivation"
+            android:textColor="@color/block_text"
+            android:textSize="16sp"
+            android:textStyle="italic" />
+
+        <!-- Таймер обратного отсчета -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Разблокировка через:"
+                android:textColor="@color/block_text"
+                android:textSize="14sp" />
+
+            <TextView
+                android:id="@+id/tvTimeRemaining"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:textColor="@color/block_accent"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                tools:text="08:30:45" />
+
+        </LinearLayout>
+
+        <!-- Время разблокировки -->
+        <TextView
+            android:id="@+id/tvUnlockTime"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/block_unlock_time"
+            android:textColor="@color/block_text"
+            android:textSize="14sp" />
+
+    </LinearLayout>
+
+</FrameLayout>
